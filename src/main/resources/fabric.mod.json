@@ -1,0 +1,29 @@
+{
+	"schemaVersion": 1,
+	"id": "shutterblur",
+	"version": "${version}",
+	"name": "Shutterblur",
+	"description": "Motion blur when you turn or move fast. Your hand and HUD stay sharp.",
+	"authors": ["SpeedyCoder1192"],
+	"license": "MIT",
+	"icon": "assets/shutterblur/icon.png",
+	"contact": {
+		"sources": "https://github.com/SpeedyCoder1192/shutterblur",
+		"issues": "https://github.com/SpeedyCoder1192/shutterblur/issues"
+	},
+	"environment": "client",
+	"entrypoints": {
+		"client": ["dev.shutterblur.Shutterblur"],
+		"modmenu": ["dev.shutterblur.ModMenuCompat"]
+	},
+	"mixins": ["shutterblur.mixins.json"],
+	"depends": {
+		"fabricloader": ">=0.16.0",
+		"minecraft": "${minecraft}",
+		"java": ">=${java}",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"modmenu": "*"
+	}
+}

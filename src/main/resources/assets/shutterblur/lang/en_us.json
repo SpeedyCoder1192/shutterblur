@@ -1,0 +1,13 @@
+{
+  "key.category.shutterblur.main": "Shutterblur",
+  "key.shutterblur.toggle": "Toggle Motion Blur",
+  "key.shutterblur.settings": "Motion Blur Settings",
+  "shutterblur.on": "Motion blur on",
+  "shutterblur.off": "Motion blur off",
+  "shutterblur.options.title": "Motion Blur Settings",
+  "shutterblur.options.enabled": "Motion Blur",
+  "shutterblur.options.strength": "Strength",
+  "shutterblur.options.strength.tooltip": "How far things smear. 100% is what a camera would see in 1/60 of a second.",
+  "shutterblur.options.rush": "Speed Blur",
+  "shutterblur.options.rush.tooltip": "Extra blur towards the screen edges when you go fast, like with an elytra or riptide."
+}

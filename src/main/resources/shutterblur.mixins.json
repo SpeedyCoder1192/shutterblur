@@ -1,0 +1,14 @@
+{
+	"required": true,
+	"minVersion": "0.8",
+	"package": "dev.shutterblur.mixin",
+	"compatibilityLevel": "JAVA_${java}",
+	"client": [
+		"LevelRenderMixin",
+		"PostChainAccessor",
+		"PostPassAccessor"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}
